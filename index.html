@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Jogo da Memória da Copa</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1>MEMÓRIA DA COPA</h1>
+    <p class="subtitulo">Encontre os pares de figurinhas!</p>
+    
+    <div class="container-placar">
+        <div class="caixa-placar">
+            <span id="moves" class="numero">0</span>
+            <span class="rotulo">JOGADAS</span>
+        </div>
+        <div class="caixa-placar">
+            <span id="pairs" class="numero">0/7</span>
+            <span class="rotulo">PARES</span>
+        </div>
+    </div>
+
+    <div class="tabuleiro" id="board"></div>
+
+    <button onclick="reiniciarJogo()">Novo Jogo</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

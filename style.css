@@ -1,0 +1,96 @@
+body {
+    font-family: Arial;
+    background-color: green;
+    color: yellow;
+    text-shadow: 1px 1px 2px black;
+    text-align: center;
+}
+
+h1 {
+    font-size: 40px;
+}
+
+.subtitulo {
+    font-size: 15px;
+    color: white;
+}
+
+.container-placar {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.caixa-placar {
+    background-color: rgba(255, 255, 255, 0.2);
+    border: 1px solid white;
+    border-radius: 8px;
+    width: 80px;
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.numero {
+    font-size: 20px;
+    font-weight: bold;
+    color: white; 
+}
+
+.rotulo {
+    font-size: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+.tabuleiro {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+.carta {
+    width: 90px;
+    height: 120px;
+    background-color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    border: 2px solid white;
+}
+
+.carta img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.carta .img-verso {
+    display: block;
+}
+
+.carta .img-frente {
+    display: none;
+}
+
+.carta.virada .img-verso {
+    display: none;
+}
+
+.carta.virada .img-frente {
+    display: block;
+}
+
+button {
+    background-color: #f4d12a;
+    color: #4a6828;
+    border: none;
+    padding: 10px 30px;
+    font-size: 15px;
+    font-weight: bold;
+    border-radius: 20px;
+    cursor: pointer;
+}
